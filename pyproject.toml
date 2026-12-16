@@ -1,0 +1,17 @@
+[project]
+name = "token-demo-etl"
+version = "0.1.0"
+description = "Tiny transaction ETL for demoing token usage in GitHub Copilot"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not contract'"
+markers = [
+    "contract: noisy row-level data checks, only for the compression demo",
+]
