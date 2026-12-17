@@ -1,4 +1,4 @@
-# Lever 3: cache (slides 20–21)
+# Lever 3: cache (slides 70–71)
 
 Two short sessions with the same three questions. Only difference: in run 2
 you switch model before turn 3. Read-only questions, so no reset is needed

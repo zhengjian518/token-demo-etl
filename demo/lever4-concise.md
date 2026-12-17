@@ -1,4 +1,4 @@
-# Lever 4: be concise (slide 22)
+# Lever 4: be concise (slide 72)
 
 Two runs from baseline, same model, new chat each time. Watch the **output** tokens.
 

@@ -1,4 +1,4 @@
-# Lever 1: tool output compression (slide 18)
+# Lever 1: tool output compression (slide 68)
 
 Two runs of the same prompt: setting **off**, then setting **on**. Same model both times.
 

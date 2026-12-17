@@ -1,4 +1,4 @@
-# Lever 2: model choice (slide 19)
+# Lever 2: model choice (slide 69)
 
 Same prompt, two runs from baseline: one lightweight model, one powerful model.
 Before running, hover the two models in the model picker to show the price per token type.
